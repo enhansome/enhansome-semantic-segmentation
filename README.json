@@ -51,7 +51,7 @@
                     "open_issues": 275,
                     "owner": "qubvel",
                     "repo": "segmentation_models",
-                    "stars": 4921,
+                    "stars": 4922,
                     "topics": [
                       "densenet",
                       "efficientnet",
@@ -744,7 +744,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77634,
+                    "stars": 77632,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -935,7 +935,7 @@
                     "open_issues": 14,
                     "owner": "isht7",
                     "repo": "pytorch-deeplab-resnet",
-                    "stars": 601,
+                    "stars": 600,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -1187,7 +1187,7 @@
                     "open_issues": 20,
                     "owner": "wkentaro",
                     "repo": "pytorch-fcn",
-                    "stars": 1776,
+                    "stars": 1775,
                     "topics": [
                       "computer-vision",
                       "convolutional-networks",
@@ -1833,7 +1833,7 @@
                     "open_issues": 275,
                     "owner": "qubvel",
                     "repo": "segmentation_models",
-                    "stars": 4921,
+                    "stars": 4922,
                     "topics": [
                       "densenet",
                       "efficientnet",
@@ -1987,7 +1987,7 @@
                     "open_issues": 82,
                     "owner": "CSAILVision",
                     "repo": "semantic-segmentation-pytorch",
-                    "stars": 5089,
+                    "stars": 5087,
                     "topics": [
                       "ade20k",
                       "pytorch",
@@ -2013,7 +2013,7 @@
                     "open_issues": 31,
                     "owner": "fyu",
                     "repo": "drn",
-                    "stars": 1102,
+                    "stars": 1101,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -2354,7 +2354,7 @@
                     "open_issues": 275,
                     "owner": "qubvel",
                     "repo": "segmentation_models",
-                    "stars": 4921,
+                    "stars": 4922,
                     "topics": [
                       "densenet",
                       "efficientnet",
@@ -3255,7 +3255,7 @@
                     "open_issues": 275,
                     "owner": "qubvel",
                     "repo": "segmentation_models",
-                    "stars": 4921,
+                    "stars": 4922,
                     "topics": [
                       "densenet",
                       "efficientnet",
@@ -3387,7 +3387,7 @@
                     "open_issues": 62,
                     "owner": "CASIA-IVA-Lab",
                     "repo": "DANet",
-                    "stars": 2465,
+                    "stars": 2464,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -3415,7 +3415,7 @@
                     "open_issues": 5,
                     "owner": "juntang-zhuang",
                     "repo": "ShelfNet",
-                    "stars": 251,
+                    "stars": 250,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -3499,7 +3499,7 @@
                     "open_issues": 41,
                     "owner": "yu-changqian",
                     "repo": "TorchSeg",
-                    "stars": 1408,
+                    "stars": 1407,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -3581,7 +3581,7 @@
                     "open_issues": 41,
                     "owner": "yu-changqian",
                     "repo": "TorchSeg",
-                    "stars": 1408,
+                    "stars": 1407,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:59:39.508Z"
@@ -3991,7 +3991,7 @@
                     "open_issues": 44,
                     "owner": "4uiiurz1",
                     "repo": "pytorch-nested-unet",
-                    "stars": 1054,
+                    "stars": 1055,
                     "topics": [
                       "image-segmentation",
                       "pytorch",
@@ -4263,7 +4263,7 @@
                     "open_issues": 1967,
                     "owner": "open-mmlab",
                     "repo": "mmdetection",
-                    "stars": 33058,
+                    "stars": 33057,
                     "topics": [
                       "cascade-rcnn",
                       "convnext",
@@ -4305,7 +4305,7 @@
                     "open_issues": 2020,
                     "owner": "matterport",
                     "repo": "Mask_RCNN",
-                    "stars": 25577,
+                    "stars": 25578,
                     "topics": [
                       "instance-segmentation",
                       "keras",
@@ -4353,7 +4353,7 @@
                     "open_issues": 142,
                     "owner": "CharlesShang",
                     "repo": "FastMaskRCNN",
-                    "stars": 3078,
+                    "stars": 3077,
                     "topics": [
                       "coco",
                       "detection",
@@ -5443,7 +5443,7 @@
             "open_issues": 781,
             "owner": "microsoft",
             "repo": "AirSim",
-            "stars": 18638,
+            "stars": 18639,
             "topics": [
               "ai",
               "airsim",
@@ -5602,7 +5602,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-05T16:49:17Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "PaddlePaddle",
             "repo": "PaddleSeg",
             "stars": 9419,
@@ -5638,7 +5638,7 @@
             "open_issues": 82,
             "owner": "CSAILVision",
             "repo": "semantic-segmentation-pytorch",
-            "stars": 5089,
+            "stars": 5087,
             "topics": [
               "ade20k",
               "pytorch",
@@ -5664,7 +5664,7 @@
             "open_issues": 275,
             "owner": "qubvel",
             "repo": "segmentation_models",
-            "stars": 4921,
+            "stars": 4922,
             "topics": [
               "densenet",
               "efficientnet",
@@ -5706,7 +5706,7 @@
             "open_issues": 133,
             "owner": "meetps",
             "repo": "pytorch-semseg",
-            "stars": 3402,
+            "stars": 3401,
             "topics": [
               "deep-learning",
               "fully-convolutional-networks",
@@ -5864,7 +5864,7 @@
             "open_issues": 41,
             "owner": "yu-changqian",
             "repo": "TorchSeg",
-            "stars": 1408,
+            "stars": 1407,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -5927,7 +5927,7 @@
             "open_issues": 14,
             "owner": "warmspringwinds",
             "repo": "pytorch-segmentation-detection",
-            "stars": 757,
+            "stars": 754,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -6054,7 +6054,7 @@
             "open_issues": 93,
             "owner": "phillipi",
             "repo": "pix2pix",
-            "stars": 10663,
+            "stars": 10662,
             "topics": [
               "computer-graphics",
               "computer-vision",
@@ -6126,7 +6126,7 @@
             "open_issues": 609,
             "owner": "cvat-ai",
             "repo": "cvat",
-            "stars": 17223,
+            "stars": 17227,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -6164,11 +6164,11 @@
             "id": 58374888,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T10:19:31Z",
-            "open_issues": 98,
+            "last_commit": "2026-11-29T15:28:58Z",
+            "open_issues": 89,
             "owner": "wkentaro",
             "repo": "labelme",
-            "stars": 16349,
+            "stars": 16347,
             "topics": [
               "annotations",
               "classification",
@@ -7004,7 +7004,7 @@
                 "open_issues": 20,
                 "owner": "beamandrew",
                 "repo": "medical-data",
-                "stars": 6048,
+                "stars": 6047,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:59:39.508Z"
@@ -7091,7 +7091,7 @@
             "open_issues": 13,
             "owner": "trailbehind",
             "repo": "DeepOSM",
-            "stars": 1328,
+            "stars": 1327,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -7679,7 +7679,7 @@
                 "open_issues": 93,
                 "owner": "phillipi",
                 "repo": "pix2pix",
-                "stars": 10663,
+                "stars": 10662,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -7947,10 +7947,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T05:31:44Z",
-            "open_issues": 305,
+            "open_issues": 307,
             "owner": "keras-team",
             "repo": "keras",
-            "stars": 64458,
+            "stars": 64459,
             "topics": [
               "data-science",
               "deep-learning",
@@ -7980,7 +7980,7 @@
             "open_issues": 47,
             "owner": "kjw0612",
             "repo": "awesome-deep-vision",
-            "stars": 11197,
+            "stars": 11196,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -8001,7 +8001,7 @@
             "open_issues": 47,
             "owner": "kjw0612",
             "repo": "awesome-deep-vision",
-            "stars": 11197,
+            "stars": 11196,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -8022,7 +8022,7 @@
             "open_issues": 14,
             "owner": "warmspringwinds",
             "repo": "pytorch-segmentation-detection",
-            "stars": 757,
+            "stars": 754,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:39.508Z"
@@ -8234,7 +8234,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:48:35.739Z",
+    "last_updated": "2026-11-29T15:50:55.099Z",
     "original_repository_info": {
       "archived": false,
       "description": ":metal: awesome-semantic-segmentation",
@@ -8246,7 +8246,7 @@
       "open_issues": 17,
       "owner": "mrgloom",
       "repo": "awesome-semantic-segmentation",
-      "stars": 10854,
+      "stars": 10852,
       "topics": [
         "benchmark",
         "deeplearning",
